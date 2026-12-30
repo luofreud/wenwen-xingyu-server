@@ -1,0 +1,1371 @@
+[
+ {
+  "id": "major-00",
+  "numeral": "0",
+  "arcana": "major",
+  "suit": null,
+  "name": "愚人",
+  "en": "The Fool",
+  "element": "风",
+  "astro": "天王星",
+  "upright_keywords": [
+   "新起点",
+   "轻装上阵",
+   "好奇试水",
+   "不被框住"
+  ],
+  "upright_summary": "先迈出第一步试试水，别还没开始就自己吓自己。",
+  "reversed_summary": "步子迈得太急或心里没底，先把风险和底线兜住再动。",
+  "advice_upright": "挑一个试错成本最低的小切口先动手，边走边调整。"
+ },
+ {
+  "id": "major-01",
+  "numeral": "I",
+  "arcana": "major",
+  "suit": null,
+  "name": "魔术师",
+  "en": "The Magician",
+  "element": "风",
+  "astro": "水星",
+  "upright_keywords": [
+   "主动创造",
+   "资源齐备",
+   "沟通促成",
+   "执行力"
+  ],
+  "upright_summary": "你手上的条件比你以为的多，差的是动手开始。",
+  "reversed_summary": "想法很多但落地太散，小心只停留在嘴上或过度包装。",
+  "advice_upright": "把现有的资源列出来，今天用上其中一样。"
+ },
+ {
+  "id": "major-02",
+  "numeral": "II",
+  "arcana": "major",
+  "suit": null,
+  "name": "女祭司",
+  "en": "The High Priestess",
+  "element": "水",
+  "astro": "月亮",
+  "upright_keywords": [
+   "静观其变",
+   "直觉敏锐",
+   "保留底牌",
+   "未明朗"
+  ],
+  "upright_summary": "水下还有你没看到的真实信息，先别急着表态或摊牌。",
+  "reversed_summary": "心里一直在猜却不肯核实，或者把不该说的话提前说出去了。",
+  "advice_upright": "少说多看，多留意对方动作里的细节，把底牌捏在手里。"
+ },
+ {
+  "id": "major-03",
+  "numeral": "III",
+  "arcana": "major",
+  "suit": null,
+  "name": "皇后",
+  "en": "The Empress",
+  "element": "土",
+  "astro": "金星",
+  "upright_keywords": [
+   "丰盛滋养",
+   "好感吸引",
+   "舒适节奏",
+   "结果孕育"
+  ],
+  "upright_summary": "这件事自带滋养和好感，按舒服的节奏慢慢养出成果。",
+  "reversed_summary": "你可能付出过头反而把自己弄累了，或者太急着要回报。",
+  "advice_upright": "先照顾好自己的状态和审美体验，用温和稳定的方式推进。"
+ },
+ {
+  "id": "major-04",
+  "numeral": "IV",
+  "arcana": "major",
+  "suit": null,
+  "name": "皇帝",
+  "en": "The Emperor",
+  "element": "火",
+  "astro": "白羊座",
+  "upright_keywords": [
+   "定规矩",
+   "扛责任",
+   "边界清晰",
+   "稳住局面"
+  ],
+  "upright_summary": "别靠情绪和默契，直接把规则、权责和底线立清楚。",
+  "reversed_summary": "要么抓得太死让对方窒息，要么该拍板时一直往后退。",
+  "advice_upright": "用明确的标准说话：什么时候交、怎么算、谁负责，一条条定好。"
+ },
+ {
+  "id": "major-05",
+  "numeral": "V",
+  "arcana": "major",
+  "suit": null,
+  "name": "教皇",
+  "en": "The Hierophant",
+  "element": "土",
+  "astro": "金牛座",
+  "upright_keywords": [
+   "按规矩办",
+   "前辈指点",
+   "长期承诺",
+   "稳妥路线"
+  ],
+  "upright_summary": "走成熟稳妥的正规路径，多听懂行前辈或业内规则。",
+  "reversed_summary": "老办法已经不灵了，别为了讨好标准而硬套不合身的框架。",
+  "advice_upright": "找一位真正有经验的过来人问一句，按经得起检验的流程走。"
+ },
+ {
+  "id": "major-06",
+  "numeral": "VI",
+  "arcana": "major",
+  "suit": null,
+  "name": "恋人",
+  "en": "The Lovers",
+  "element": "风",
+  "astro": "双子座",
+  "upright_keywords": [
+   "双向奔赴",
+   "价值观一致",
+   "关键选择",
+   "合作契合"
+  ],
+  "upright_summary": "关键在于真诚对齐和做出明确选择，选你真正认同的那一边。",
+  "reversed_summary": "两边都想要反而哪边都抓不住，或者表面和气、核心诉求没对齐。",
+  "advice_upright": "把心底最看重的那条标准摆出来，做一次不后悔的决定。"
+ },
+ {
+  "id": "major-07",
+  "numeral": "VII",
+  "arcana": "major",
+  "suit": null,
+  "name": "战车",
+  "en": "The Chariot",
+  "element": "水",
+  "astro": "巨蟹座",
+  "upright_keywords": [
+   "果断推进",
+   "掌控方向",
+   "赢下竞争",
+   "破局前行"
+  ],
+  "upright_summary": "握紧方向、往前走的一张牌，说的是决心和主动。",
+  "reversed_summary": "两股力量在互相扯后腿，硬冲容易翻车，得先统一目标。",
+  "advice_upright": "定一个清楚的截止时间，先推动最关键的一步。"
+ },
+ {
+  "id": "major-08",
+  "numeral": "VIII",
+  "arcana": "major",
+  "suit": null,
+  "name": "力量",
+  "en": "Strength",
+  "element": "火",
+  "astro": "狮子座",
+  "upright_keywords": [
+   "以柔克刚",
+   "稳住心态",
+   "内在底气",
+   "耐心驯服"
+  ],
+  "upright_summary": "用稳定、耐心和温和去面对难的事，不用硬碰硬。",
+  "reversed_summary": "最近容易被情绪牵着走，或者还没试就先怀疑自己扛不住。",
+  "advice_upright": "稳住呼吸和节奏，用长期耐力把对方或难题慢慢磨顺。"
+ },
+ {
+  "id": "major-09",
+  "numeral": "IX",
+  "arcana": "major",
+  "suit": null,
+  "name": "隐士",
+  "en": "The Hermit",
+  "element": "土",
+  "astro": "处女座",
+  "upright_keywords": [
+   "独处复盘",
+   "沉淀思考",
+   "慢下来",
+   "向内找答案"
+  ],
+  "upright_summary": "先退一步安静复盘，外界的喧闹给不了你真正想要的答案。",
+  "reversed_summary": "一个人闷头想太多已经陷入死胡同，需要出来透透气。",
+  "advice_upright": "留出一段不被打扰的独处时间，把得失写下来看清主线。"
+ },
+ {
+  "id": "major-10",
+  "numeral": "X",
+  "arcana": "major",
+  "suit": null,
+  "name": "命运之轮",
+  "en": "Wheel of Fortune",
+  "element": "火",
+  "astro": "木星",
+  "upright_keywords": [
+   "转机到来",
+   "顺势而为",
+   "节点变化",
+   "意外机遇"
+  ],
+  "upright_summary": "外面的情况在变，说的是跟着变化调整，不死守老办法。",
+  "reversed_summary": "同一类问题又绕回来了，说明旧应对方式该彻底换掉。",
+  "advice_upright": "留意最近出现的新邀请，先了解一下再说。"
+ },
+ {
+  "id": "major-11",
+  "numeral": "XI",
+  "arcana": "major",
+  "suit": null,
+  "name": "正义",
+  "en": "Justice",
+  "element": "风",
+  "astro": "天秤座",
+  "upright_keywords": [
+   "客观权衡",
+   "契约条款",
+   "因果对等",
+   "公事公办"
+  ],
+  "upright_summary": "把感情滤镜拿掉，看事实、看账目、看付出和回报是否对等。",
+  "reversed_summary": "这件事里有人在和稀泥，或者合同/分工没写明留下隐患。",
+  "advice_upright": "把条件摆上桌面一条条核对，白纸黑字或明确口头约定最保稳。"
+ },
+ {
+  "id": "major-12",
+  "numeral": "XII",
+  "arcana": "major",
+  "suit": null,
+  "name": "倒吊人",
+  "en": "The Hanged Man",
+  "element": "水",
+  "astro": "海王星",
+  "upright_keywords": [
+   "换个视角",
+   "主动暂停",
+   "以退为进",
+   "等待成熟"
+  ],
+  "upright_summary": "现在强推只会撞墙，不如主动暂停，换个角度重新看整盘棋。",
+  "reversed_summary": "明明知道耗下去没结果，却因为不甘心沉没成本继续僵着。",
+  "advice_upright": "暂时放下执念，试着站在对方或旁观者的立场倒推一遍。"
+ },
+ {
+  "id": "major-13",
+  "numeral": "XIII",
+  "arcana": "major",
+  "suit": null,
+  "name": "死神",
+  "en": "Death",
+  "element": "水",
+  "astro": "天蝎座",
+  "upright_keywords": [
+   "彻底翻篇",
+   "断舍离",
+   "旧局结束",
+   "腾出新生"
+  ],
+  "upright_summary": "一个阶段走到了头，说的是告别和翻篇，和生死没有关系。",
+  "reversed_summary": "该结束的还在拖，越拖越耗精力。",
+  "advice_upright": "选一件早该收尾的小事，今天把它了结。"
+ },
+ {
+  "id": "major-14",
+  "numeral": "XIV",
+  "arcana": "major",
+  "suit": null,
+  "name": "节制",
+  "en": "Temperance",
+  "element": "火",
+  "astro": "射手座",
+  "upright_keywords": [
+   "平衡磨合",
+   "循序渐进",
+   "调和差异",
+   "稳中见效"
+  ],
+  "upright_summary": "不用走极端，把两边诉求调和到中间档，慢慢磨合就能跑顺。",
+  "reversed_summary": "节奏忽快忽慢、投入忽冷忽热，容易把本来能成的事搞散。",
+  "advice_upright": "每天保持稳定的小步推进，找一个双方都能接受的折中方案。"
+ },
+ {
+  "id": "major-15",
+  "numeral": "XV",
+  "arcana": "major",
+  "suit": null,
+  "name": "恶魔",
+  "en": "The Devil",
+  "element": "土",
+  "astro": "摩羯座",
+  "upright_keywords": [
+   "欲望绑定",
+   "现实诱惑",
+   "看清执念",
+   "利益牵扯"
+  ],
+  "upright_summary": "说的是放不下的习惯或关系，看清是什么在牵着你。",
+  "reversed_summary": "明知道不舒服，却还是回到老样子。",
+  "advice_upright": "直面自己真正图什么（钱、认可还是陪伴），别被画饼牵着走。"
+ },
+ {
+  "id": "major-16",
+  "numeral": "XVI",
+  "arcana": "major",
+  "suit": null,
+  "name": "高塔",
+  "en": "The Tower",
+  "element": "火",
+  "astro": "火星",
+  "upright_keywords": [
+   "突发打破",
+   "真相摊牌",
+   "拆掉虚幻",
+   "强制重启"
+  ],
+  "upright_summary": "有些事本来就建在不牢的假设上，看清它，比硬撑着更省力。",
+  "reversed_summary": "问题已经露了头，却还在假装没事。",
+  "advice_upright": "先保住最要紧的，别急着什么都修。"
+ },
+ {
+  "id": "major-17",
+  "numeral": "XVII",
+  "arcana": "major",
+  "suit": null,
+  "name": "星星",
+  "en": "The Star",
+  "element": "风",
+  "astro": "水瓶座",
+  "upright_keywords": [
+   "希望回暖",
+   "长期愿景",
+   "真诚疗愈",
+   "方向清朗"
+  ],
+  "upright_summary": "希望和耐心的一张牌，提醒你别只看眼前这几天。",
+  "reversed_summary": "因为眼前没立刻看到反馈就灰心了，容易低估自己的长期价值。",
+  "advice_upright": "把眼光放长远一点，按你真正喜欢和认同的方向继续做下去。"
+ },
+ {
+  "id": "major-18",
+  "numeral": "XVIII",
+  "arcana": "major",
+  "suit": null,
+  "name": "月亮",
+  "en": "The Moon",
+  "element": "水",
+  "astro": "双鱼座",
+  "upright_keywords": [
+   "迷雾未散",
+   "情绪起伏",
+   "潜在顾虑",
+   "谨防误判"
+  ],
+  "upright_summary": "信息还不清楚，心里的不安会把事情放大，先别在半夜做决定。",
+  "reversed_summary": "一直猜，却没有去问。",
+  "advice_upright": "只信摆在面前的客观事实，重要决定等睡一觉、查清楚再说。"
+ },
+ {
+  "id": "major-19",
+  "numeral": "XIX",
+  "arcana": "major",
+  "suit": null,
+  "name": "太阳",
+  "en": "The Sun",
+  "element": "火",
+  "astro": "太阳",
+  "upright_keywords": [
+   "明朗顺畅",
+   "自信展现",
+   "好消息",
+   "公开认可"
+  ],
+  "upright_summary": "明朗、坦率的一张牌，说的是把真实的自己拿出来，大方表达和争取。",
+  "reversed_summary": "方向没问题，但别为了面子强撑或期待高到让自己喘不过气。",
+  "advice_upright": "别藏着掖着，把你做的事说给一个人听。"
+ },
+ {
+  "id": "major-20",
+  "numeral": "XX",
+  "arcana": "major",
+  "suit": null,
+  "name": "审判",
+  "en": "Judgement",
+  "element": "火",
+  "astro": "冥王星",
+  "upright_keywords": [
+   "关键回响",
+   "复活重启",
+   "觉醒决定",
+   "给出定论"
+  ],
+  "upright_summary": "过去做过的事有了回响，是时候清醒地做一个决定。",
+  "reversed_summary": "一直抓着过去的失误反复懊恼，反而听不见现在送到眼前的机会。",
+  "advice_upright": "想一想哪件旧事还等着你答复，给它一个明确的回答。"
+ },
+ {
+  "id": "major-21",
+  "numeral": "XXI",
+  "arcana": "major",
+  "suit": null,
+  "name": "世界",
+  "en": "The World",
+  "element": "土",
+  "astro": "土星",
+  "upright_keywords": [
+   "圆满收官",
+   "阶段达成",
+   "水到渠成",
+   "迈向下一程"
+  ],
+  "upright_summary": "这一程接近收尾，把最后一步做完，再看下一段。",
+  "reversed_summary": "核心其实已经做完了，就差最后那一步确认或交付没收口。",
+  "advice_upright": "整理成果、兑现承诺、好好庆祝一次，再开启下一个周期。"
+ },
+ {
+  "id": "wands-ace",
+  "numeral": "权杖首牌",
+  "arcana": "minor",
+  "suit": "wands",
+  "name": "权杖首牌",
+  "en": "Ace of Wands",
+  "element": "火",
+  "astro": "火元素",
+  "upright_keywords": [
+   "新冲动点燃",
+   "果断起念"
+  ],
+  "upright_summary": "心里刚冒出的这股劲头很纯，先迈出第一小步试水。",
+  "reversed_summary": "想法很多但一直没落地，或者刚起头就觉得太累想缩。",
+  "advice_upright": "趁热打铁列一个今晚就能做完的启动动作。"
+ },
+ {
+  "id": "wands-two",
+  "numeral": "权杖二",
+  "arcana": "minor",
+  "suit": "wands",
+  "name": "权杖二",
+  "en": "II of Wands",
+  "element": "火",
+  "astro": "火元素",
+  "upright_keywords": [
+   "格局规划",
+   "站在高处权衡"
+  ],
+  "upright_summary": "你已经看到更大的可能性了，现在需要定下往哪边走。",
+  "reversed_summary": "眼界看到了，但脚还在原地打转，怕失去眼前的稳妥。",
+  "advice_upright": "把未来三个月想要的结果写下来，选一条主线。"
+ },
+ {
+  "id": "wands-three",
+  "numeral": "权杖三",
+  "arcana": "minor",
+  "suit": "wands",
+  "name": "权杖三",
+  "en": "III of Wands",
+  "element": "火",
+  "astro": "火元素",
+  "upright_keywords": [
+   "向外拓展",
+   "合作与远景推进"
+  ],
+  "upright_summary": "前期铺垫开始见效，适合把目光放远、找外部合作或新渠道。",
+  "reversed_summary": "外援或回款比预期慢，或者合作方步调没跟上。",
+  "advice_upright": "主动联系一个外部资源或渠道，把盘子往外推一推。"
+ },
+ {
+  "id": "wands-four",
+  "numeral": "权杖四",
+  "arcana": "minor",
+  "suit": "wands",
+  "name": "权杖四",
+  "en": "IV of Wands",
+  "element": "火",
+  "astro": "火元素",
+  "upright_keywords": [
+   "阶段庆贺",
+   "团队/关系稳固"
+  ],
+  "upright_summary": "阶段性成果稳住了，适合和重要的人一起庆祝或巩固关系。",
+  "reversed_summary": "表面热闹但内部有些小别扭没说开，或者还没真正稳下来。",
+  "advice_upright": "给自己和搭档一个正向反馈，把好的做法固定成习惯。"
+ },
+ {
+  "id": "wands-five",
+  "numeral": "权杖五",
+  "arcana": "minor",
+  "suit": "wands",
+  "name": "权杖五",
+  "en": "V of Wands",
+  "element": "火",
+  "astro": "火元素",
+  "upright_keywords": [
+   "良性竞争",
+   "意见碰撞"
+  ],
+  "upright_summary": "周围竞争激烈或大家各执一词，这是把真实诉求摊开的机会。",
+  "reversed_summary": "表面一团和气，其实暗地里都在较劲或内耗。",
+  "advice_upright": "把规则和分工摆上台面，用实力和结果说话，别怕正常交锋。"
+ },
+ {
+  "id": "wands-six",
+  "numeral": "权杖六",
+  "arcana": "minor",
+  "suit": "wands",
+  "name": "权杖六",
+  "en": "VI of Wands",
+  "element": "火",
+  "astro": "火元素",
+  "upright_keywords": [
+   "公开认可",
+   "拿下胜利"
+  ],
+  "upright_summary": "努力被看见、得到认可的一张牌。",
+  "reversed_summary": "太在意别人怎么夸你，反而背上了偶像包袱。",
+  "advice_upright": "大方说出你做成了什么，也谢谢帮过你的人。"
+ },
+ {
+  "id": "wands-seven",
+  "numeral": "权杖七",
+  "arcana": "minor",
+  "suit": "wands",
+  "name": "权杖七",
+  "en": "VII of Wands",
+  "element": "火",
+  "astro": "火元素",
+  "upright_keywords": [
+   "守住立场",
+   "顶住压力"
+  ],
+  "upright_summary": "你站在自己的位置上，要守住看重的东西。",
+  "reversed_summary": "一个人扛太多线，防线快撑不住了，容易妥协放弃。",
+  "advice_upright": "守住最核心的底线和利益，别轻易被对方节奏带偏。"
+ },
+ {
+  "id": "wands-eight",
+  "numeral": "权杖八",
+  "arcana": "minor",
+  "suit": "wands",
+  "name": "权杖八",
+  "en": "VIII of Wands",
+  "element": "火",
+  "astro": "火元素",
+  "upright_keywords": [
+   "高速推进",
+   "消息快传"
+  ],
+  "upright_summary": "节奏变快、消息变多的一张牌，提醒你跟上，也别漏掉细节。",
+  "reversed_summary": "节奏太快导致沟通漏掉细节，或者突然被临时变故打断。",
+  "advice_upright": "把最急的那件先回了，别让它压着你。"
+ },
+ {
+  "id": "wands-nine",
+  "numeral": "权杖九",
+  "arcana": "minor",
+  "suit": "wands",
+  "name": "权杖九",
+  "en": "IX of Wands",
+  "element": "火",
+  "astro": "火元素",
+  "upright_keywords": [
+   "咬牙坚持",
+   "最后的防线"
+  ],
+  "upright_summary": "有点累了，还在坚持。先看看还剩多少力气，再决定往前还是歇一下。",
+  "reversed_summary": "过去受过的伤让你现在谁都不敢信，反而把自己累垮。",
+  "advice_upright": "给自己留一段休息，再接着做。"
+ },
+ {
+  "id": "wands-ten",
+  "numeral": "权杖十",
+  "arcana": "minor",
+  "suit": "wands",
+  "name": "权杖十",
+  "en": "X of Wands",
+  "element": "火",
+  "astro": "火元素",
+  "upright_keywords": [
+   "责任超载",
+   "负重前行"
+  ],
+  "upright_summary": "你把太多人的事都揽在自己身上了，能扛但真的太重了。",
+  "reversed_summary": "快被琐事和责任压垮了，到了必须减负和交接的临界点。",
+  "advice_upright": "把手头任务按轻重缓急砍掉三成，只留核心产出。"
+ },
+ {
+  "id": "wands-page",
+  "numeral": "权杖侍从",
+  "arcana": "minor",
+  "suit": "wands",
+  "name": "权杖侍从",
+  "en": "Page of Wands",
+  "element": "火",
+  "astro": "火元素",
+  "upright_keywords": [
+   "热情试探",
+   "好消息萌芽"
+  ],
+  "upright_summary": "有新的灵感、邀约或跃跃欲试的机会出现，适合带着好奇心去试。",
+  "reversed_summary": "想法很兴奋但缺乏执行耐心，或者期待的消息一时半会没回音。",
+  "advice_upright": "先去打听清楚情况、做个小样，保持轻快的心态。"
+ },
+ {
+  "id": "wands-knight",
+  "numeral": "权杖骑士",
+  "arcana": "minor",
+  "suit": "wands",
+  "name": "权杖骑士",
+  "en": "Knight of Wands",
+  "element": "火",
+  "astro": "火元素",
+  "upright_keywords": [
+   "说干就干",
+   "热血冲锋"
+  ],
+  "upright_summary": "行动力拉满，适合快速出击、表态或短期攻坚，别磨蹭。",
+  "reversed_summary": "冲得太猛没看清路况，容易话赶话把关系或预算搞僵。",
+  "advice_upright": "趁现在有冲劲，把最难啃的那一步先推开。"
+ },
+ {
+  "id": "wands-queen",
+  "numeral": "权杖王后",
+  "arcana": "minor",
+  "suit": "wands",
+  "name": "权杖王后",
+  "en": "Queen of Wands",
+  "element": "火",
+  "astro": "火元素",
+  "upright_keywords": [
+   "自信魅力",
+   "热情主导"
+  ],
+  "upright_summary": "你的自信和感染力本身就是王牌，大方拿主意反而更服众。",
+  "reversed_summary": "容易因为面子或没被关注而焦躁，对身边人态度变冲。",
+  "advice_upright": "主动站出来协调氛围，用坦荡和热情带动大家。"
+ },
+ {
+  "id": "wands-king",
+  "numeral": "权杖国王",
+  "arcana": "minor",
+  "suit": "wands",
+  "name": "权杖国王",
+  "en": "King of Wands",
+  "element": "火",
+  "astro": "火元素",
+  "upright_keywords": [
+   "大局掌控",
+   "领袖担当"
+  ],
+  "upright_summary": "站在全局视角拍板推进，你的魄力和远见能把散沙聚成局。",
+  "reversed_summary": "太想立刻按你的意思办，容易忽略一线执行的实际困难。",
+  "advice_upright": "定好大方向和激励机制，把具体执行交给靠谱的人。"
+ },
+ {
+  "id": "cups-ace",
+  "numeral": "圣杯首牌",
+  "arcana": "minor",
+  "suit": "cups",
+  "name": "圣杯首牌",
+  "en": "Ace of Cups",
+  "element": "水",
+  "astro": "水元素",
+  "upright_keywords": [
+   "心动涌现",
+   "情感与灵感激荡"
+  ],
+  "upright_summary": "心里有新的感受冒出来，可能是喜欢，也可能是想创作。",
+  "reversed_summary": "心里明明有波动却强装冷漠，或者期待落空后有点委屈。",
+  "advice_upright": "顺从真实的喜欢和善意，给对方或自己一个温柔的回应。"
+ },
+ {
+  "id": "cups-two",
+  "numeral": "圣杯二",
+  "arcana": "minor",
+  "suit": "cups",
+  "name": "圣杯二",
+  "en": "II of Cups",
+  "element": "水",
+  "astro": "水元素",
+  "upright_keywords": [
+   "双向奔赴",
+   "平等合作"
+  ],
+  "upright_summary": "两个人愿意靠近、把话说到一起的一张牌。",
+  "reversed_summary": "表面客气但心里各怀心思，有话没直接说透导致误会。",
+  "advice_upright": "约对方一对一好好聊一次，把共同目标或心意确认下来。"
+ },
+ {
+  "id": "cups-three",
+  "numeral": "圣杯三",
+  "arcana": "minor",
+  "suit": "cups",
+  "name": "圣杯三",
+  "en": "III of Cups",
+  "element": "水",
+  "astro": "水元素",
+  "upright_keywords": [
+   "聚会同庆",
+   "贵人朋友相助"
+  ],
+  "upright_summary": "朋友、相聚和一起高兴，说的是身边人给你的支持。",
+  "reversed_summary": "无效社交太多让人疲惫，或群聊/圈子里出现让人别扭的流言。",
+  "advice_upright": "约一个懂你的朋友，随便聊聊。"
+ },
+ {
+  "id": "cups-four",
+  "numeral": "圣杯四",
+  "arcana": "minor",
+  "suit": "cups",
+  "name": "圣杯四",
+  "en": "IV of Cups",
+  "element": "水",
+  "astro": "水元素",
+  "upright_keywords": [
+   "审美疲劳",
+   "对现状提不起劲"
+  ],
+  "upright_summary": "手头的选项你都有点看不上，其实新机会就在旁边递过来。",
+  "reversed_summary": "闷太久终于开始想通了，准备试着接触外界的新鲜事。",
+  "advice_upright": "别光盯着缺憾叹气，看看身边一直默默支持你的人或小机会。"
+ },
+ {
+  "id": "cups-five",
+  "numeral": "圣杯五",
+  "arcana": "minor",
+  "suit": "cups",
+  "name": "圣杯五",
+  "en": "V of Cups",
+  "element": "水",
+  "astro": "水元素",
+  "upright_keywords": [
+   "沉湎遗憾",
+   "忽略仍在身边的"
+  ],
+  "upright_summary": "还在为失去或没成的事难受，其实手里还留着两张能打的好牌。",
+  "reversed_summary": "最难过的劲头正在过去，开始把目光移回眼下还能把握的事。",
+  "advice_upright": "允许自己难过一会儿，然后回头清点一下手上剩下的资源。"
+ },
+ {
+  "id": "cups-six",
+  "numeral": "圣杯六",
+  "arcana": "minor",
+  "suit": "cups",
+  "name": "圣杯六",
+  "en": "VI of Cups",
+  "element": "水",
+  "astro": "水元素",
+  "upright_keywords": [
+   "念旧重逢",
+   "温暖照拂"
+  ],
+  "upright_summary": "想起老朋友、旧时光，在熟悉的地方找回安心。",
+  "reversed_summary": "一直拿过去的好来对比现在，反而对当下生活挑剔不前。",
+  "advice_upright": "问候一位很久没联系的老友。"
+ },
+ {
+  "id": "cups-seven",
+  "numeral": "圣杯七",
+  "arcana": "minor",
+  "suit": "cups",
+  "name": "圣杯七",
+  "en": "VII of Cups",
+  "element": "水",
+  "astro": "水元素",
+  "upright_keywords": [
+   "选择太多",
+   "容易看花眼"
+  ],
+  "upright_summary": "眼前诱惑和想法很多，看着都很美，但不少只是虚的滤镜。",
+  "reversed_summary": "开始把不切实际的幻想划掉，准备选一条最务实的路。",
+  "advice_upright": "把所有选项列在纸上，去掉包装，只留“真的能兑现”的那一项。"
+ },
+ {
+  "id": "cups-eight",
+  "numeral": "圣杯八",
+  "arcana": "minor",
+  "suit": "cups",
+  "name": "圣杯八",
+  "en": "VIII of Cups",
+  "element": "水",
+  "astro": "水元素",
+  "upright_keywords": [
+   "主动离开",
+   "去寻找更有意义的"
+  ],
+  "upright_summary": "表面看似还过得去，但你心里知道该转身去追更高层的追求了。",
+  "reversed_summary": "想走又舍不得沉没成本，在原地来回折腾消耗自己。",
+  "advice_upright": "既然这里已经给不了你想要的成长，体面收尾往前走吧。"
+ },
+ {
+  "id": "cups-nine",
+  "numeral": "圣杯九",
+  "arcana": "minor",
+  "suit": "cups",
+  "name": "圣杯九",
+  "en": "IX of Cups",
+  "element": "水",
+  "astro": "水元素",
+  "upright_keywords": [
+   "心愿达成",
+   "自我满足"
+  ],
+  "upright_summary": "满足和愿望的一张牌，问的是你真正想要什么。",
+  "reversed_summary": "东西拿到手了却还是觉得不够，或者只在意别人羡不羡慕。",
+  "advice_upright": "写下三样你已经有的、让你高兴的东西。"
+ },
+ {
+  "id": "cups-ten",
+  "numeral": "圣杯十",
+  "arcana": "minor",
+  "suit": "cups",
+  "name": "圣杯十",
+  "en": "X of Cups",
+  "element": "水",
+  "astro": "水元素",
+  "upright_keywords": [
+   "家庭和美",
+   "长期归属感"
+  ],
+  "upright_summary": "归属和陪伴的一张牌，说的是和重要的人在一起的踏实。",
+  "reversed_summary": "外人看着挺好，其实家里或团队内部有些默契断了需要修补。",
+  "advice_upright": "陪重要的人好好吃顿饭。"
+ },
+ {
+  "id": "cups-page",
+  "numeral": "圣杯侍从",
+  "arcana": "minor",
+  "suit": "cups",
+  "name": "圣杯侍从",
+  "en": "Page of Cups",
+  "element": "水",
+  "astro": "水元素",
+  "upright_keywords": [
+   "温柔讯息",
+   "纯真直觉"
+  ],
+  "upright_summary": "柔软、好奇的一张牌，提醒你留意心里的小感受。",
+  "reversed_summary": "太容易被别人一句话刺痛，或者用幻想逃避眼前的具体问题。",
+  "advice_upright": "用最简单的话，把一份善意说出来。"
+ },
+ {
+  "id": "cups-knight",
+  "numeral": "圣杯骑士",
+  "arcana": "minor",
+  "suit": "cups",
+  "name": "圣杯骑士",
+  "en": "Knight of Cups",
+  "element": "水",
+  "astro": "水元素",
+  "upright_keywords": [
+   "浪漫邀约",
+   "随心意而动"
+  ],
+  "upright_summary": "带着心意走过来的一张牌，说的是表达和浪漫。",
+  "reversed_summary": "话说得很好听但行动跟不上，小心三分钟热度的暧昧。",
+  "advice_upright": "把心意落到一件具体的小事上。"
+ },
+ {
+  "id": "cups-queen",
+  "numeral": "圣杯王后",
+  "arcana": "minor",
+  "suit": "cups",
+  "name": "圣杯王后",
+  "en": "Queen of Cups",
+  "element": "水",
+  "astro": "水元素",
+  "upright_keywords": [
+   "共情力强",
+   "温柔治愈"
+  ],
+  "upright_summary": "你的温柔和倾听非常有力量，先照顾好情绪，事情自然会顺。",
+  "reversed_summary": "把别人的烦恼全背到自己身上，导致自己内耗又委屈。",
+  "advice_upright": "用温和坚定的方式沟通，大家都会愿意向你敞开心扉。"
+ },
+ {
+  "id": "cups-king",
+  "numeral": "圣杯国王",
+  "arcana": "minor",
+  "suit": "cups",
+  "name": "圣杯国王",
+  "en": "King of Cups",
+  "element": "水",
+  "astro": "水元素",
+  "upright_keywords": [
+   "情绪稳定",
+   "包容稳重"
+  ],
+  "upright_summary": "遇事沉得住气，既懂人心又不失分寸，是团队和关系里的定海神针。",
+  "reversed_summary": "表面不动声色，其实心里算盘打得很深，或用冷漠惩罚对方。",
+  "advice_upright": "用成熟、包容的态度去接住局面，别被一时的情绪波澜带跑。"
+ },
+ {
+  "id": "swords-ace",
+  "numeral": "宝剑首牌",
+  "arcana": "minor",
+  "suit": "swords",
+  "name": "宝剑首牌",
+  "en": "Ace of Swords",
+  "element": "风",
+  "astro": "风元素",
+  "upright_keywords": [
+   "一针见血",
+   "思路彻底清晰"
+  ],
+  "upright_summary": "看清真相的时刻到了！用理性砍掉纠结，果断做个明白决定。",
+  "reversed_summary": "脑子一团乱麻，或者嘴上不饶人把本能谈成的事说僵了。",
+  "advice_upright": "把核心问题浓缩成一句话，直接给出明确态度或方案。"
+ },
+ {
+  "id": "swords-two",
+  "numeral": "宝剑二",
+  "arcana": "minor",
+  "suit": "swords",
+  "name": "宝剑二",
+  "en": "II of Swords",
+  "element": "风",
+  "astro": "风元素",
+  "upright_keywords": [
+   "蒙眼僵持",
+   "逃避做决定"
+  ],
+  "upright_summary": "两边利弊差不多，你不想得罪任何一边所以暂时蒙住眼睛拖着。",
+  "reversed_summary": "继续拖下去只会让局面自己替你选，不如主动睁眼看清。",
+  "advice_upright": "摘掉滤镜，把最不想面对的那个缺点摆出来比较。"
+ },
+ {
+  "id": "swords-three",
+  "numeral": "宝剑三",
+  "arcana": "minor",
+  "suit": "swords",
+  "name": "宝剑三",
+  "en": "III of Swords",
+  "element": "风",
+  "astro": "风元素",
+  "upright_keywords": [
+   "直面刺痛",
+   "说破真相"
+  ],
+  "upright_summary": "有些话或真相确实扎心，但看清总比一直被蒙在鼓里强。",
+  "reversed_summary": "最痛的时期已经在退潮，别再自己反复咀嚼那些伤人的细节。",
+  "advice_upright": "允许失望发生，把注意力立刻转回保护自己和下一步止损。"
+ },
+ {
+  "id": "swords-four",
+  "numeral": "宝剑四",
+  "arcana": "minor",
+  "suit": "swords",
+  "name": "宝剑四",
+  "en": "IV of Swords",
+  "element": "风",
+  "astro": "风元素",
+  "upright_keywords": [
+   "强制休整",
+   "暂停内耗"
+  ],
+  "upright_summary": "现在最该做的不是硬拼，而是关掉消息睡一觉、留白恢复精力。",
+  "reversed_summary": "身体和脑子都透支了还在硬撑，效率极低还容易出错。",
+  "advice_upright": "推掉非必要安排，给自己留半天彻底安静的独处时间。"
+ },
+ {
+  "id": "swords-five",
+  "numeral": "宝剑五",
+  "arcana": "minor",
+  "suit": "swords",
+  "name": "宝剑五",
+  "en": "V of Swords",
+  "element": "风",
+  "astro": "风元素",
+  "upright_keywords": [
+   "赢了争吵",
+   "输了关系"
+  ],
+  "upright_summary": "哪怕嘴上占了上风，最后也可能两败俱伤，不值得为了争一口气硬杠。",
+  "reversed_summary": "别再纠结谁对谁错，再吵下去只会把仅剩的体面也消耗光。",
+  "advice_upright": "先退出这场消耗战，保住实际利益比争个面子重要得多。"
+ },
+ {
+  "id": "swords-six",
+  "numeral": "宝剑六",
+  "arcana": "minor",
+  "suit": "swords",
+  "name": "宝剑六",
+  "en": "VI of Swords",
+  "element": "风",
+  "astro": "风元素",
+  "upright_keywords": [
+   "带着经验离开",
+   "平稳过渡"
+  ],
+  "upright_summary": "虽然心里还有点留恋，但正在离开消耗的旧环境，往更稳妥的地方去。",
+  "reversed_summary": "明知旧地方留不住了，却因为怕陌生而一直拖着不肯挪窝。",
+  "advice_upright": "列出哪些要带走、哪些可以留下，一步一步来。"
+ },
+ {
+  "id": "swords-seven",
+  "numeral": "宝剑七",
+  "arcana": "minor",
+  "suit": "swords",
+  "name": "宝剑七",
+  "en": "VII of Swords",
+  "element": "风",
+  "astro": "风元素",
+  "upright_keywords": [
+   "留个心眼",
+   "讲究策略"
+  ],
+  "upright_summary": "不必一下子把所有想法都说出去，先想清楚哪些要讲、怎么讲。",
+  "reversed_summary": "想走捷径或隐瞒实情容易被抓包，不如直接坦白省心。",
+  "advice_upright": "重要的约定，把条款再看一遍。"
+ },
+ {
+  "id": "swords-eight",
+  "numeral": "宝剑八",
+  "arcana": "minor",
+  "suit": "swords",
+  "name": "宝剑八",
+  "en": "VIII of Swords",
+  "element": "风",
+  "astro": "风元素",
+  "upright_keywords": [
+   "画地为牢",
+   "其实门没锁"
+  ],
+  "upright_summary": "真正困住你的不是外界条件，而是你脑子里预设的“我不行/不敢动”。",
+  "reversed_summary": "突然想通了那些条条框框都是自己吓自己，准备挣脱束缚。",
+  "advice_upright": "找一个客观的局外人聊两句，你会发现其实还有别的解法。"
+ },
+ {
+  "id": "swords-nine",
+  "numeral": "宝剑九",
+  "arcana": "minor",
+  "suit": "swords",
+  "name": "宝剑九",
+  "en": "IX of Swords",
+  "element": "风",
+  "astro": "风元素",
+  "upright_keywords": [
+   "深夜焦虑",
+   "把问题想太大"
+  ],
+  "upright_summary": "夜里容易把担心放大，天亮再看，往往没有那么吓人。",
+  "reversed_summary": "一个人反复想，没有说给别人听。",
+  "advice_upright": "把担心的事一条条写下来，挑一条能做的先做。如果一直睡不好，找信任的人或医生聊聊。"
+ },
+ {
+  "id": "swords-ten",
+  "numeral": "宝剑十",
+  "arcana": "minor",
+  "suit": "swords",
+  "name": "宝剑十",
+  "en": "X of Swords",
+  "element": "风",
+  "astro": "风元素",
+  "upright_keywords": [
+   "彻底触底",
+   "坏局到此为止"
+  ],
+  "upright_summary": "一件事真的结束了，承认它结束，才有力气重新开始。",
+  "reversed_summary": "还停在那件事里，没有给自己时间恢复。",
+  "advice_upright": "先好好休息，再想下一步。"
+ },
+ {
+  "id": "swords-page",
+  "numeral": "宝剑侍从",
+  "arcana": "minor",
+  "suit": "swords",
+  "name": "宝剑侍从",
+  "en": "Page of Swords",
+  "element": "风",
+  "astro": "风元素",
+  "upright_keywords": [
+   "消息敏锐",
+   "防备试探"
+  ],
+  "upright_summary": "多留意周围的信息风向，保持清醒观察，别轻信表面话术。",
+  "reversed_summary": "容易因为嘴快或听信小道消息惹出麻烦，先核实再转发。",
+  "advice_upright": "多问具体细节、少做情绪化表态，把主动权捏在手里。"
+ },
+ {
+  "id": "swords-knight",
+  "numeral": "宝剑骑士",
+  "arcana": "minor",
+  "suit": "swords",
+  "name": "宝剑骑士",
+  "en": "Knight of Swords",
+  "element": "风",
+  "astro": "风元素",
+  "upright_keywords": [
+   "快刀斩乱麻",
+   "直奔主题"
+  ],
+  "upright_summary": "反应快、说话直的一张牌，适合把拖着的事处理掉。",
+  "reversed_summary": "说话太冲像开炮，事情还没推进就把合作方先得罪光了。",
+  "advice_upright": "先想好最要紧的一句，再开口。"
+ },
+ {
+  "id": "swords-queen",
+  "numeral": "宝剑王后",
+  "arcana": "minor",
+  "suit": "swords",
+  "name": "宝剑王后",
+  "en": "Queen of Swords",
+  "element": "风",
+  "astro": "风元素",
+  "upright_keywords": [
+   "清醒独立",
+   "原则清晰"
+  ],
+  "upright_summary": "用客观和边界感保护自己，不被画饼和情绪勒索带偏。",
+  "reversed_summary": "经历了委屈后变得浑身是刺，把真心想帮你的人也挡在门外。",
+  "advice_upright": "客客气气但立场坚定地把底线说清楚，别人反而更尊重你。"
+ },
+ {
+  "id": "swords-king",
+  "numeral": "宝剑国王",
+  "arcana": "minor",
+  "suit": "swords",
+  "name": "宝剑国王",
+  "en": "King of Swords",
+  "element": "风",
+  "astro": "风元素",
+  "upright_keywords": [
+   "专业权威",
+   "理性拍板"
+  ],
+  "upright_summary": "用清楚的规则和事实来做判断的一张牌。",
+  "reversed_summary": "光讲道理不讲人情，或者滥用规则来挑刺让人下不来台。",
+  "advice_upright": "涉及合同、钱和法律的事，找专业的人看一眼。"
+ },
+ {
+  "id": "pentacles-ace",
+  "numeral": "星币首牌",
+  "arcana": "minor",
+  "suit": "pentacles",
+  "name": "星币首牌",
+  "en": "Ace of Pentacles",
+  "element": "土",
+  "astro": "土元素",
+  "upright_keywords": [
+   "实打实的钱/机会落袋"
+  ],
+  "upright_summary": "一个实在的开始，说的是把想法变成看得见的东西。",
+  "reversed_summary": "看着诱人，条件还没谈清楚。",
+  "advice_upright": "先做出第一个小成果，哪怕很粗糙。"
+ },
+ {
+  "id": "pentacles-two",
+  "numeral": "星币二",
+  "arcana": "minor",
+  "suit": "pentacles",
+  "name": "星币二",
+  "en": "II of Pentacles",
+  "element": "土",
+  "astro": "土元素",
+  "upright_keywords": [
+   "兼顾平衡",
+   "灵活周转"
+  ],
+  "upright_summary": "同时兼顾两件事或两笔账目前还转得过来，关键在于动态调整。",
+  "reversed_summary": "两边同时拉扯让你快撑不住了，资金流或精力出现报警。",
+  "advice_upright": "排出优先级，用记账或日程表把两件事的节奏错开。"
+ },
+ {
+  "id": "pentacles-three",
+  "numeral": "星币三",
+  "arcana": "minor",
+  "suit": "pentacles",
+  "name": "星币三",
+  "en": "III of Pentacles",
+  "element": "土",
+  "astro": "土元素",
+  "upright_keywords": [
+   "专业打磨",
+   "团队分工合作"
+  ],
+  "upright_summary": "把手上的活做细，和靠得住的人分工。",
+  "reversed_summary": "团队里有人划水或标准没对齐，导致作品返工、进度拖沓。",
+  "advice_upright": "明确每个人的分工和验收标准，认真把眼前这单做好。"
+ },
+ {
+  "id": "pentacles-four",
+  "numeral": "星币四",
+  "arcana": "minor",
+  "suit": "pentacles",
+  "name": "星币四",
+  "en": "IV of Pentacles",
+  "element": "土",
+  "astro": "土元素",
+  "upright_keywords": [
+   "守住家底",
+   "捂紧钱包"
+  ],
+  "upright_summary": "想守住已有的东西，说的是安全感和控制。",
+  "reversed_summary": "抓得太紧，反而动不了。",
+  "advice_upright": "看看手里哪些真的要紧，哪些可以松一松。"
+ },
+ {
+  "id": "pentacles-five",
+  "numeral": "星币五",
+  "arcana": "minor",
+  "suit": "pentacles",
+  "name": "星币五",
+  "en": "V of Pentacles",
+  "element": "土",
+  "astro": "土元素",
+  "upright_keywords": [
+   "暂时的窘迫",
+   "其实身边有援手"
+  ],
+  "upright_summary": "眼下可能觉得手头紧或有点孤单，但别硬撑，其实身边有资源能帮到你。",
+  "reversed_summary": "最吃紧的日子开始松动，慢慢找到省钱或回血的新路子。",
+  "advice_upright": "先砍掉面子消费，主动向信得过的家人、朋友或渠道求助信息。"
+ },
+ {
+  "id": "pentacles-six",
+  "numeral": "星币六",
+  "arcana": "minor",
+  "suit": "pentacles",
+  "name": "星币六",
+  "en": "VI of Pentacles",
+  "element": "土",
+  "astro": "土元素",
+  "upright_keywords": [
+   "礼尚往来",
+   "资源互惠"
+  ],
+  "upright_summary": "给和收的平衡，说的是关系里的有来有往。",
+  "reversed_summary": "总是一方在单向输出或借钱不还，心里已经开始不平衡了。",
+  "advice_upright": "该收的大方收，该还的人情及时还。"
+ },
+ {
+  "id": "pentacles-seven",
+  "numeral": "星币七",
+  "arcana": "minor",
+  "suit": "pentacles",
+  "name": "星币七",
+  "en": "VII of Pentacles",
+  "element": "土",
+  "astro": "土元素",
+  "upright_keywords": [
+   "耐心等待收成",
+   "复盘回报率"
+  ],
+  "upright_summary": "前期耕耘已经长出苗头，现在需要一点耐心等它成熟，顺便微调策略。",
+  "reversed_summary": "投入了很久却没见预期收益，开始怀疑是不是方向选错了。",
+  "advice_upright": "复盘一下哪块投入回报率最高，把后续精力集中到那一块。"
+ },
+ {
+  "id": "pentacles-eight",
+  "numeral": "星币八",
+  "arcana": "minor",
+  "suit": "pentacles",
+  "name": "星币八",
+  "en": "VIII of Pentacles",
+  "element": "土",
+  "astro": "土元素",
+  "upright_keywords": [
+   "踏实死磕手艺",
+   "靠复利积累"
+  ],
+  "upright_summary": "把一件事天天做好的一张牌，说的是熟练和耐心。",
+  "reversed_summary": "每天重复劳动却没长进，或者觉得太枯燥开始敷衍了事。",
+  "advice_upright": "沉下心打磨一个核心技能，每一单都当成代表作来做。"
+ },
+ {
+  "id": "pentacles-nine",
+  "numeral": "星币九",
+  "arcana": "minor",
+  "suit": "pentacles",
+  "name": "星币九",
+  "en": "IX of Pentacles",
+  "element": "土",
+  "astro": "土元素",
+  "upright_keywords": [
+   "财务独立",
+   "享受高品质成果"
+  ],
+  "upright_summary": "靠自己站稳，也懂得享受的一张牌。",
+  "reversed_summary": "外面看着好，心里还是觉得不够。",
+  "advice_upright": "奖励自己一件喜欢的小东西，不用多贵。"
+ },
+ {
+  "id": "pentacles-ten",
+  "numeral": "星币十",
+  "arcana": "minor",
+  "suit": "pentacles",
+  "name": "星币十",
+  "en": "X of Pentacles",
+  "element": "土",
+  "astro": "土元素",
+  "upright_keywords": [
+   "家族基业",
+   "长期丰盛传承"
+  ],
+  "upright_summary": "家、传承和长久的一张牌，说的是你想留下什么。",
+  "reversed_summary": "家里或团队里，看法和利益没对齐。",
+  "advice_upright": "和家里人聊一次你们共同在意的事。"
+ },
+ {
+  "id": "pentacles-page",
+  "numeral": "星币侍从",
+  "arcana": "minor",
+  "suit": "pentacles",
+  "name": "星币侍从",
+  "en": "Page of Pentacles",
+  "element": "土",
+  "astro": "土元素",
+  "upright_keywords": [
+   "务实学习",
+   "踏实新机会"
+  ],
+  "upright_summary": "认真学一样东西的一张牌，从基础做起。",
+  "reversed_summary": "光看教程收藏吃灰，或者嫌弃起步报酬少不肯从基础做起。",
+  "advice_upright": "挑一个小技能，今天练二十分钟。"
+ },
+ {
+  "id": "pentacles-knight",
+  "numeral": "星币骑士",
+  "arcana": "minor",
+  "suit": "pentacles",
+  "name": "星币骑士",
+  "en": "Knight of Pentacles",
+  "element": "土",
+  "astro": "土元素",
+  "upright_keywords": [
+   "一步一个脚印",
+   "稳健交付"
+  ],
+  "upright_summary": "虽然步子不算快，但只要认准了就会稳扎稳打做到底，极度靠谱。",
+  "reversed_summary": "陷入一成不变的死循环，周围环境都变了还在用老办法死磕。",
+  "advice_upright": "按自己的节奏每天推进一点，不用跟别人比快。"
+ },
+ {
+  "id": "pentacles-queen",
+  "numeral": "星币王后",
+  "arcana": "minor",
+  "suit": "pentacles",
+  "name": "星币王后",
+  "en": "Queen of Pentacles",
+  "element": "土",
+  "astro": "土元素",
+  "upright_keywords": [
+   "会过日子",
+   "把资源养肥"
+  ],
+  "upright_summary": "把日子打理好，也照顾好自己和身边的人。",
+  "reversed_summary": "把生活和工作变成了一团琐碎杂务，天天操心却忘了让自己舒服。",
+  "advice_upright": "把身边一个角落收拾干净，给自己做顿饭。"
+ },
+ {
+  "id": "pentacles-king",
+  "numeral": "星币国王",
+  "arcana": "minor",
+  "suit": "pentacles",
+  "name": "星币国王",
+  "en": "King of Pentacles",
+  "element": "土",
+  "astro": "土元素",
+  "upright_keywords": [
+   "商业稳健",
+   "硕果累累"
+  ],
+  "upright_summary": "稳重、心里有数的一张牌，说的是踏实和负责。",
+  "reversed_summary": "太在意眼前得失，不愿意换个做法。",
+  "advice_upright": "把账算清楚再决定，涉及投资的事问专业的人。"
+ }
+]
